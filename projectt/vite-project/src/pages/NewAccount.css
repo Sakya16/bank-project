@@ -1,0 +1,56 @@
+.new-account-container {
+  width: 70%;
+  margin: auto;
+  padding: 20px;
+  background: whitesmoke;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.fetch-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.fetch-section input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.new-account-form label {
+  display: block;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.new-account-form input, textarea, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: orange;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkorange;
+}
+
+.update-btn {
+  background-color: #2196f3;
+}
+
+.update-btn:hover {
+  background-color: #1976d2;
+}

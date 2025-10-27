@@ -1,0 +1,129 @@
+/* Wrapper for whole header */
+.header-container {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+
+  
+
+}
+
+/* Top row (Logo + Personal Business) */
+.top-row {
+  display: flex;
+  align-items: flex-start;
+  padding: 10px 20px;
+  margin-bottom: 10px;
+  
+}
+
+/* Logo bends down into the bar */
+.logo {
+  width: 80px;  /* adjust as per your image */
+  height: auto;
+  margin-right: 20px;
+  position: relative;
+  z-index: 2;
+  border-bottom-left-radius: 40%;  /* makes it bend into the bar */
+  border-bottom-right-radius: 40%;
+  background-color: #00836c;  /* makes it mix with orange bar */
+  padding: 5px;
+  
+}
+
+/* Personal Business (not covered with orange) */
+.top-links a {
+  margin-right: 20px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  
+}
+
+
+/* Orange bar (50% height, full width) */
+.orange-bar {
+  background-color: #00836c;
+  height: 60px; /* adjust this */
+  width: 100%;
+  display: flex;
+  align-items: flex-end; /* place items at bottom */
+  position: relative;
+  top: -20px; /* so it overlaps behind the logo */
+  z-index: 1;
+   
+}
+
+/* Menu inside the bar */
+.menu a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+/* Indian flag (floating at top of bar) */
+.flag {
+  position: absolute;
+  top: -50px;   /* lift flag above bar */
+  left: 50%;
+  width: 40px;  /* adjust size */
+  height: auto;
+  border: 2px solid white;
+  border-radius: 4px;
+  z-index: 2;
+}
+
+
+/* Dropdown container */
+.dropdown-parent {
+  position: relative;
+}
+
+/* Dropdown menu styling */
+.dropdown-menu {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  min-width: 180px;
+  z-index: 10;
+}
+
+.dropdown-menu a {
+  padding: 10px 15px;
+  text-decoration: none;
+  color: black;
+  border-bottom: 1px solid #ddd;
+}
+
+.dropdown-menu a:hover {
+  background: orange;
+}
+
+
+.top-links{
+  display: flex;
+  align-items: center;
+  gap: 30px; /* space between personal & business */
+}
+
+.orange-bar a:hover{
+  color: orange;
+}
+.dropdown-link {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  cursor: pointer; /* 👆 Hand pointer appears on hover */
+  transition: color 0.3s ease;
+}
+.dropdown-link:hover {
+  color: orange;
+}
